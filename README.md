@@ -1,43 +1,37 @@
-# MyDailyJournal
+# MyDailyJournal — دفترچه خاطرات روزانه
 
-**Every Day Deserves a Memory.**
+یک اپلیکیشن شخصی دفترچه خاطرات دوزبانه (فارسی با تقویم جلالی / انگلیسی با تقویم میلادی) برای اندروید که با **Kotlin** و **Jetpack Compose** ساخته شده است.
 
-A Persian-English daily journal application built with Kotlin and Jetpack Compose.
+A bilingual (Persian with Jalali calendar / English with Gregorian calendar) personal daily journal application for Android built with **Kotlin** and **Jetpack Compose**.
 
-## About
+---
 
-MyDailyJournal is a personal journaling application designed to help users preserve their daily thoughts, feelings, experiences, and memories.
+## ویژگی‌ها | Key Features
 
-## Features
+* **پشتیبانی دوزبانه و راست‌به‌چپ (RTL / LTR):** جابه‌جایی سریع میان زبان‌های فارسی و انگلیسی همراه با چیدمان مناسب رابط کاربری و فونت وزیرمتن.
+* **ذخیره خودکار (Auto-Save):** ذخیره خودکار متن، حال‌وهوا، برچسب‌ها و فایل‌های ضمیمه بدون نیاز به دکمه ذخیره دستی.
+* **ضبط و پخش صدا:** امکان ضبط یادداشت صوتی روزانه و پخش یا مکث آن از داخل برنامه.
+* **پیوست فایل و گالری تصاویر:** افزودن عکس، سند و فایل به خاطرات هر روز و مشاهده پیش‌نمایش آن‌ها.
+* **خروجی PDF و بکاپ ZIP:** استخراج آرشیو خاطرات به صورت فایل PDF، تهیه نسخه پشتیبان کامل ZIP و بازیابی اطلاعات.
+* **امنیت و یادآور:** قفل ورود با اثر انگشت یا رمز گوشی و تنظیم یادآور روزانه برای نوشتن خاطرات.
+* **شخصی‌سازی و آمار:** انتخاب تم رنگی، حالت شب (Dark Mode)، تنظیم اندازه فونت و مشاهده آمار نوشتن و حال‌وهوا.
 
-- Daily journal entries
-- Persian and English language support
-- Dark and light themes
-- Daily mood tracking
-- Calendar and timeline
-- Search and tags
-- Photo, audio, and file attachments
-- Memories from previous years
-- PDF export
-- Backup and restore
-- Biometric authentication
-- Daily reminders
+---
 
-## Developer
+## ساختار پوشه‌ها | Project Structure
 
-**Ahmad Jafari**
-
-Designed & Developed by Ahmad Jafari.
-
-## Technology
-
-- Kotlin
-- Jetpack Compose
-- Material 3
-- Android SDK
-
-## Copyright
-
-Copyright © 2026 Ahmad Jafari.
-
-All rights reserved.
+```text
+MyDailyJournal/
+├── app/
+│   └── src/
+│       └── main/
+│           ├── java/com/example/dailyjournal/
+│           │   ├── MainActivity.kt
+│           │   ├── JournalDbHelper.kt
+│           │   └── ReminderReceiver.kt
+│           └── res/
+├── gradle/
+├── build.gradle.kts
+├── settings.gradle.kts
+├── gradle.properties
+└── .gitignore
